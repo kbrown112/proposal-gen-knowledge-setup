@@ -1,0 +1,26 @@
+[project]
+name = "knowledge_test"
+version = "0.1.0"
+description = "knowledge_test using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]>=0.165.1,<1.0.0",
+    "azure-identity>=1.15.0",
+    "openai>=1.0.0",
+    "docling>=2.48.0",
+]
+
+[project.scripts]
+knowledge_test = "knowledge_test.main:run"
+run_crew = "knowledge_test.main:run"
+train = "knowledge_test.main:train"
+replay = "knowledge_test.main:replay"
+test = "knowledge_test.main:test"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"
